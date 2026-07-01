@@ -1,30 +1,30 @@
 @import "tailwindcss";
 
 :root {
-  --background: #f6f4ee;
-  --foreground: #15231e;
-  --panel: rgba(255, 255, 255, 0.82);
+  --background: #fbfbf8;
+  --foreground: #13233f;
+  --panel: rgba(255, 255, 255, 0.88);
   --panel-strong: #ffffff;
-  --muted: #5b6d66;
-  --border: rgba(21, 35, 30, 0.12);
-  --brand: #0f766e;
-  --brand-strong: #115e59;
-  --accent: #f97316;
-  --shadow: 0 20px 60px rgba(15, 23, 42, 0.10);
+  --muted: #68758d;
+  --border: rgba(19, 35, 63, 0.10);
+  --brand: #1455d9;
+  --brand-strong: #0e43ab;
+  --accent: #ffc516;
+  --shadow: 0 20px 60px rgba(19, 35, 63, 0.08);
   --font-body: "Aptos", "Segoe UI", sans-serif;
-  --font-heading: "Trebuchet MS", "Aptos Display", "Segoe UI", sans-serif;
+  --font-heading: "Iowan Old Style", "Palatino Linotype", serif;
 }
 
 html[data-theme="dark"] {
-  --background: #0f1720;
-  --foreground: #edf5f1;
-  --panel: rgba(14, 24, 33, 0.86);
-  --panel-strong: #13212b;
-  --muted: #9db0ac;
-  --border: rgba(237, 245, 241, 0.12);
-  --brand: #14b8a6;
-  --brand-strong: #0f766e;
-  --accent: #fb923c;
+  --background: #08111f;
+  --foreground: #f6f8ff;
+  --panel: rgba(11, 23, 42, 0.86);
+  --panel-strong: #10213d;
+  --muted: #98a4bc;
+  --border: rgba(246, 248, 255, 0.12);
+  --brand: #6ea0ff;
+  --brand-strong: #4d84f2;
+  --accent: #ffd24f;
   --shadow: 0 24px 70px rgba(2, 8, 23, 0.45);
 }
 
@@ -49,8 +49,9 @@ html[data-theme="dark"] {
 
 html {
   background:
-    radial-gradient(circle at top, rgba(15, 118, 110, 0.10), transparent 32%),
-    linear-gradient(180deg, rgba(249, 115, 22, 0.06), transparent 20%),
+    radial-gradient(circle at top left, rgba(20, 85, 217, 0.08), transparent 26%),
+    radial-gradient(circle at top right, rgba(255, 197, 22, 0.18), transparent 24%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.6), transparent 24%),
     var(--background);
 }
 

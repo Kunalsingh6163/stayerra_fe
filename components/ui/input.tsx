@@ -13,7 +13,7 @@ export function Input({ className, error, id, label, ...props }: InputProps) {
       <input
         id={id}
         className={cn(
-          "w-full rounded-2xl border border-border bg-panel-strong px-4 py-3 text-app outline-none transition placeholder:text-muted/80 focus:border-brand focus:ring-4 focus:ring-brand/10",
+          "w-full rounded-[1.25rem] border border-[#dde5f0] bg-white px-4 py-3.5 text-app outline-none transition placeholder:text-muted/80 focus:border-brand focus:ring-4 focus:ring-brand/10",
           error && "border-red-500 focus:border-red-500 focus:ring-red-500/10",
           className,
         )}
